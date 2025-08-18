@@ -6,6 +6,8 @@ return {
 			opts = {
 				ensure_installed = {
 					"stylua",
+					"prettierd",
+					"prettier",
 				},
 			},
 		},
@@ -20,6 +22,8 @@ return {
 		-- Define your formatters
 		formatters_by_ft = {
 			lua = { "stylua" },
+			typescript = { "prettierd", "prettier", stop_after_first = true },
+			javascript = { "prettierd", "prettier", stop_after_first = true },
 			-- python = { "isort", "black" },
 			-- javascript = { "prettierd", "prettier", stop_after_first = true },
 		},
