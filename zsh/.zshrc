@@ -20,6 +20,8 @@ SAVEHIST=10000
 
 alias ls=eza
 alias img="kitten icat"
+alias ssh="kitten ssh"
+alias lvim="NVIM_APPNAME=lvim nvim"
 
 
 setopt autocd
@@ -52,3 +54,10 @@ bindkey -M menuselect 'j' vi-down-line-or-history
 bindkey '^ ' autosuggest-accept # accept autosuggestion with ctrl + space
 
 export PATH=$PATH:/home/chucky/.spicetify
+
+# bun completions
+[ -s "/home/chucky/.bun/_bun" ] && source "/home/chucky/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"

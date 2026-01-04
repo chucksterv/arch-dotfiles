@@ -1,0 +1,12 @@
+keyd
+Shift capslock to capslock
+capslock to escape
+capslock down to ctrl
+
+noto emoji font or emojis didn't work for some reason.
+(Look into this)
+
+DNS. There was no dns running and that created problems.
+Had to set up a systemd service. check and figure out what that is.
+
+
